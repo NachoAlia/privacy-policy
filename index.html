@@ -1,78 +1,596 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Política de Privacidad</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      line-height: 1.6;
-      margin: 40px;
-      max-width: 800px;
-      color: #222;
-    }
-    h1, h2 {
-      color: #000;
-    }
-    a {
-      color: #1a73e8;
-      text-decoration: none;
-    }
-    a:hover {
-      text-decoration: underline;
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidad — Titann</title>
+<meta name="description" content="Política de privacidad de las aplicaciones Android publicadas por Ignacio Alianiello (Titann): qué datos se tratan, servicios de terceros, derechos según la Ley 25.326 y cómo pedir la eliminación de datos.">
+<link rel="canonical" href="https://nachoalia.github.io/privacy-policy/">
+<link rel="alternate" hreflang="es" href="https://nachoalia.github.io/privacy-policy/">
+<link rel="alternate" hreflang="en" href="https://nachoalia.github.io/en/privacy.html">
+<link rel="alternate" hreflang="x-default" href="https://nachoalia.github.io/privacy-policy/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Titann">
+<meta property="og:locale" content="es_AR">
+<meta property="og:title" content="Política de Privacidad — Titann">
+<meta property="og:description" content="Qué datos tratan las aplicaciones Android de Titann, servicios de terceros y tus derechos según la Ley 25.326.">
+<meta property="og:url" content="https://nachoalia.github.io/privacy-policy/">
+<meta property="og:image" content="https://nachoalia.github.io/assets/img/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b132b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%230b132b'/%3E%3Cpath d='M15 21h34' stroke='%23f3f6fb' stroke-width='7' stroke-linecap='round'/%3E%3Cpath d='M32 21v26' stroke='%23f3f6fb' stroke-width='7' stroke-linecap='round'/%3E%3Ccircle cx='47' cy='45' r='4.5' fill='%237fb0e8'/%3E%3C/svg%3E" type="image/svg+xml">
+<link rel="apple-touch-icon" href="https://nachoalia.github.io/assets/img/apple-touch-icon.png">
+
+<!-- ==========================================================================
+     ESTA PÁGINA ES AUTOCONTENIDA A PROPÓSITO.
+     Es la URL enlazada desde la ficha de Google Play, así que el CSS va embebido
+     acá abajo en vez de cargarse desde otro repo: así la página se ve bien
+     aunque el repo nachoalia.github.io no esté desplegado o cambie de estructura.
+     Si cambiás el diseño del sitio principal, acordate de volcar el CSS nuevo acá.
+     ========================================================================== -->
+<style>
+/* ==========================================================================
+   Titann — hoja de estilos única
+   HTML + CSS puro. Sin frameworks, sin build step, sin webfonts externas.
+   ========================================================================== */
+
+/* --- Tokens --------------------------------------------------------------- */
+:root {
+  --bg:            #fbfbfc;
+  --surface:       #ffffff;
+  --surface-alt:   #f4f5f7;
+  --ink:           #111827;
+  --ink-soft:      #39414f;
+  --muted:         #5b6472;
+  --border:        #e3e6ea;
+  --accent:        #2a4d7d;
+  --accent-ink:    #1f3b63;
+  --accent-hover:  #1f3b63;
+  --brand-deep:    #0b132b;
+  --warn-bg:       #fff8e6;
+  --warn-border:   #e8c96a;
+  --warn-ink:      #6b4e07;
+
+  --radius:        10px;
+  --radius-lg:     14px;
+  --shadow:        0 1px 2px rgba(16, 24, 40, .04), 0 1px 3px rgba(16, 24, 40, .06);
+  --maxw:          1060px;
+  --measure:       70ch;
+
+  --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue",
+          Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg:          #0d1117;
+    --surface:     #151b23;
+    --surface-alt: #1b222c;
+    --ink:         #e8ecf1;
+    --ink-soft:    #cbd3dd;
+    --muted:       #96a1b0;
+    --border:      #262d38;
+    --accent:      #7fb0e8;
+    --accent-ink:  #a8caf2;
+    --accent-hover:#a8caf2;
+    --warn-bg:     #2a2410;
+    --warn-border: #6b5a1f;
+    --warn-ink:    #e4cf8a;
+    --shadow:      0 1px 2px rgba(0, 0, 0, .35);
+  }
+}
+
+/* --- Reset ---------------------------------------------------------------- */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
+body {
+  margin: 0;
+  font-family: var(--font);
+  font-size: clamp(1rem, .97rem + .15vw, 1.0625rem);
+  line-height: 1.65;
+  color: var(--ink);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+img, svg { max-width: 100%; height: auto; display: block; }
+h1, h2, h3 { line-height: 1.22; color: var(--ink); text-wrap: balance; letter-spacing: -.015em; }
+h1 { font-size: clamp(1.9rem, 1.5rem + 2vw, 2.85rem); margin: 0 0 .5em; }
+h2 { font-size: clamp(1.3rem, 1.15rem + .7vw, 1.65rem); margin: 2.2em 0 .6em; }
+h3 { font-size: 1.08rem; margin: 1.8em 0 .4em; }
+p, li { color: var(--ink-soft); }
+p { margin: 0 0 1.1em; }
+ul, ol { padding-left: 1.3em; }
+li { margin: .3em 0; }
+small { font-size: .875rem; color: var(--muted); }
+code { font-family: var(--mono); font-size: .9em; background: var(--surface-alt);
+       border: 1px solid var(--border); border-radius: 5px; padding: .1em .35em; }
+
+a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px;
+    text-decoration-thickness: 1px; }
+a:hover { color: var(--accent-hover); text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+
+/* --- Layout --------------------------------------------------------------- */
+.container { width: 100%; max-width: var(--maxw); margin-inline: auto; padding-inline: clamp(1.1rem, 4vw, 2rem); }
+.skip-link {
+  position: absolute; left: -9999px; top: 0; z-index: 100;
+  background: var(--accent); color: #fff; padding: .7rem 1.1rem;
+  border-radius: 0 0 var(--radius) 0; text-decoration: none; font-weight: 600;
+}
+.skip-link:focus { left: 0; color: #fff; }
+
+/* --- Header --------------------------------------------------------------- */
+.site-header {
+  position: sticky; top: 0; z-index: 50;
+  background: color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter: saturate(1.4) blur(10px);
+  border-bottom: 1px solid var(--border);
+}
+@supports not (backdrop-filter: blur(1px)) { .site-header { background: var(--bg); } }
+.site-header .container {
+  display: flex; align-items: center; gap: 1rem;
+  min-height: 62px; flex-wrap: wrap;
+}
+.brand {
+  display: inline-flex; align-items: center; gap: .55rem;
+  font-weight: 700; font-size: 1.08rem; letter-spacing: -.02em;
+  color: var(--ink); text-decoration: none; margin-right: auto;
+}
+.brand:hover { color: var(--ink); }
+.brand-mark { width: 26px; height: 26px; border-radius: 7px; flex: none; display: block; }
+.site-nav { display: flex; align-items: center; gap: .15rem; flex-wrap: wrap; }
+.site-nav a {
+  display: inline-flex; align-items: center; min-height: 44px;
+  padding: 0 .7rem; border-radius: var(--radius);
+  color: var(--muted); text-decoration: none; font-size: .945rem; font-weight: 500;
+}
+.site-nav a:hover { color: var(--ink); background: var(--surface-alt); }
+.site-nav a[aria-current="page"] { color: var(--ink); font-weight: 650; }
+.lang-switch {
+  display: inline-flex; align-items: center; margin-left: .35rem;
+  border: 1px solid var(--border); border-radius: var(--radius);
+  overflow: hidden; background: var(--surface);
+}
+.lang-switch a, .lang-switch span {
+  display: inline-flex; align-items: center; min-height: 36px; padding: 0 .6rem;
+  font-size: .8rem; font-weight: 650; letter-spacing: .04em; text-decoration: none;
+  color: var(--muted);
+}
+.lang-switch [aria-current="true"] { background: var(--surface-alt); color: var(--ink); }
+.lang-switch a:hover { color: var(--ink); background: var(--surface-alt); }
+
+/* --- Hero ----------------------------------------------------------------- */
+.hero { padding: clamp(3rem, 8vw, 5.5rem) 0 clamp(2rem, 5vw, 3.25rem); }
+.hero .eyebrow {
+  display: inline-block; font-size: .8rem; font-weight: 650; letter-spacing: .09em;
+  text-transform: uppercase; color: var(--muted); margin: 0 0 1rem;
+}
+.hero p.lead {
+  font-size: clamp(1.06rem, 1rem + .45vw, 1.28rem);
+  color: var(--ink-soft); max-width: 60ch; margin-bottom: 1.9rem;
+}
+.hero-actions { display: flex; flex-wrap: wrap; gap: .7rem; }
+
+/* --- Botones -------------------------------------------------------------- */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: .5rem;
+  min-height: 46px; padding: 0 1.25rem;
+  border-radius: var(--radius); border: 1px solid var(--border);
+  background: var(--surface); color: var(--ink);
+  font: inherit; font-size: .96rem; font-weight: 600;
+  text-decoration: none; cursor: pointer;
+  transition: background-color .15s ease, border-color .15s ease, transform .1s ease;
+}
+.btn:hover { background: var(--surface-alt); color: var(--ink); text-decoration: none; }
+.btn:active { transform: translateY(1px); }
+.btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn-primary:hover { background: var(--accent-hover); border-color: var(--accent-hover); color: #fff; }
+@media (prefers-color-scheme: dark) {
+  .btn-primary { color: var(--brand-deep); }
+  .btn-primary:hover { color: var(--brand-deep); }
+}
+.btn[aria-disabled="true"] {
+  opacity: .55; cursor: not-allowed; pointer-events: none;
+  background: var(--surface-alt); color: var(--muted);
+}
+.btn-sm { min-height: 40px; padding: 0 .9rem; font-size: .9rem; }
+
+/* --- Secciones ------------------------------------------------------------ */
+.section { padding: clamp(2.5rem, 6vw, 4rem) 0; border-top: 1px solid var(--border); }
+.section-head { max-width: var(--measure); margin-bottom: 1.8rem; }
+.section-head h2 { margin-top: 0; }
+.section-head p { color: var(--muted); margin-bottom: 0; }
+
+/* --- Grillas y tarjetas --------------------------------------------------- */
+.grid { display: grid; gap: 1.1rem; }
+.grid-3 { grid-template-columns: repeat(auto-fit, minmax(255px, 1fr)); }
+.card {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius-lg); padding: 1.4rem; box-shadow: var(--shadow);
+}
+.card h3 { margin-top: 0; }
+.card p:last-child { margin-bottom: 0; }
+
+.app-card { display: flex; flex-direction: column; gap: .35rem; }
+.app-card .app-icon {
+  width: 56px; height: 56px; border-radius: 13px; margin-bottom: .6rem;
+  border: 1px solid var(--border); background: var(--surface-alt); object-fit: cover;
+}
+.app-card h3 { margin: 0; font-size: 1.1rem; }
+.app-card .app-desc { color: var(--muted); font-size: .94rem; margin: .2rem 0 1rem; flex: 1; }
+.app-card .app-meta { font-size: .8rem; color: var(--muted); font-family: var(--mono); margin: 0 0 .9rem; word-break: break-all; }
+.app-card.is-placeholder { border-style: dashed; background: transparent; box-shadow: none; }
+.app-card.is-placeholder h3, .app-card.is-placeholder .app-desc { color: var(--muted); }
+
+/* --- Franja de contacto --------------------------------------------------- */
+.contact-strip {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius-lg); padding: clamp(1.4rem, 4vw, 2.2rem);
+  box-shadow: var(--shadow);
+}
+.contact-strip h2 { margin-top: 0; }
+.email-link {
+  display: inline-block; font-size: clamp(1.05rem, 1rem + .5vw, 1.3rem);
+  font-weight: 650; word-break: break-all;
+}
+
+/* --- Páginas de texto legal ----------------------------------------------- */
+.legal { padding: clamp(2.2rem, 5vw, 3.5rem) 0 1rem; }
+.legal-body { max-width: var(--measure); }
+.legal-body > .lead, .legal p.lead {
+  font-size: clamp(1.04rem, 1rem + .35vw, 1.18rem);
+  color: var(--ink-soft); margin-bottom: 1.6rem;
+}
+.legal-body h2 { scroll-margin-top: 80px; }
+.updated {
+  display: inline-block; font-size: .85rem; color: var(--muted);
+  background: var(--surface-alt); border: 1px solid var(--border);
+  border-radius: 999px; padding: .25rem .75rem; margin-bottom: 1.6rem;
+}
+.toc {
+  background: var(--surface-alt); border: 1px solid var(--border);
+  border-radius: var(--radius); padding: 1.1rem 1.3rem; margin: 0 0 2.2rem;
+  max-width: var(--measure);
+}
+.toc h2 { font-size: .8rem; text-transform: uppercase; letter-spacing: .08em;
+          color: var(--muted); margin: 0 0 .6rem; }
+.toc ol { margin: 0; padding-left: 1.25em; columns: 2; column-gap: 2rem; }
+@media (max-width: 560px) { .toc ol { columns: 1; } }
+.toc li { margin: .15em 0; }
+.toc a { color: var(--ink-soft); }
+
+/* Bloques TODO: visibles mientras ajustás, se borran eliminando el <div>. */
+.todo {
+  background: var(--warn-bg); border: 1px solid var(--warn-border);
+  border-left-width: 4px; border-radius: var(--radius);
+  padding: .9rem 1.1rem; margin: 1.2rem 0; color: var(--warn-ink);
+  font-size: .92rem;
+}
+.todo p { color: inherit; margin: 0; }
+.todo p + p { margin-top: .5em; }
+.todo strong { letter-spacing: .04em; }
+
+.callout {
+  background: var(--surface-alt); border: 1px solid var(--border);
+  border-left: 4px solid var(--accent); border-radius: var(--radius);
+  padding: 1rem 1.2rem; margin: 1.4rem 0;
+}
+.callout p:last-child { margin-bottom: 0; }
+
+/* --- Footer --------------------------------------------------------------- */
+.site-footer {
+  border-top: 1px solid var(--border); margin-top: clamp(2.5rem, 6vw, 4rem);
+  padding: 2rem 0 2.5rem; background: var(--surface-alt);
+}
+.site-footer .container {
+  display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem;
+  justify-content: space-between;
+}
+.site-footer p { margin: 0; font-size: .9rem; color: var(--muted); }
+.footer-links { display: flex; flex-wrap: wrap; gap: .25rem .4rem; align-items: center;
+                list-style: none; margin: 0; padding: 0; }
+.footer-links li { margin: 0; display: inline-flex; align-items: center; }
+.footer-links li + li::before { content: "·"; color: var(--border); margin-right: .4rem; }
+.footer-links a { color: var(--muted); font-size: .9rem; text-decoration: none;
+                  padding: .35rem .15rem; }
+.footer-links a:hover { color: var(--ink); text-decoration: underline; }
+
+/* --- Utilidades ----------------------------------------------------------- */
+.visually-hidden {
+  position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+.center-narrow { max-width: 54ch; }
+.mt-0 { margin-top: 0; }
+
+</style>
 </head>
 <body>
 
-  <h1>Política de Privacidad</h1>
+<a class="skip-link" href="#main">Saltar al contenido</a>
 
-  <p>Esta aplicación (en adelante, "la App") es un anotador de generala desarrollado con fines de entretenimiento.</p>
-
-  <p>La App utiliza servicios de terceros que pueden recopilar información utilizada para identificarte.</p>
-
-  <h2>Recopilación y uso de información</h2>
-  <p>La App no recopila información personal directamente.</p>
-
-  <p>Sin embargo, utiliza servicios de terceros que pueden recopilar información automáticamente, como:</p>
-  <ul>
-    <li>Dirección IP</li>
-    <li>Tipo de dispositivo</li>
-    <li>Sistema operativo</li>
-    <li>Identificadores publicitarios</li>
-  </ul>
-
-  <p>Estos datos se utilizan para mostrar anuncios relevantes y mejorar la experiencia del usuario.</p>
-
-  <h2>Publicidad</h2>
-  <p>La App utiliza Google AdMob, un servicio de publicidad proporcionado por Google.</p>
-
-  <p>AdMob puede utilizar tecnologías como cookies y/o identificadores de dispositivos móviles para mostrar anuncios personalizados.</p>
-
-  <p>Podés obtener más información sobre cómo Google utiliza los datos en el siguiente enlace:</p>
-  <p>
-    <a href="https://policies.google.com/technologies/ads" target="_blank">
-      https://policies.google.com/technologies/ads
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="https://nachoalia.github.io/">
+      <svg class="brand-mark" viewBox="0 0 64 64" width="26" height="26" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="15" fill="#0b132b"/><path d="M15 21h34" stroke="#f3f6fb" stroke-width="7" stroke-linecap="round"/><path d="M32 21v26" stroke="#f3f6fb" stroke-width="7" stroke-linecap="round"/><circle cx="47" cy="45" r="4.5" fill="#7fb0e8"/></svg>
+      Titann
     </a>
-  </p>
+    <nav class="site-nav" aria-label="Principal">
+      <a href="https://nachoalia.github.io/">Inicio</a>
+      <a href="https://nachoalia.github.io/#apps">Apps</a>
+      <a href="https://nachoalia.github.io/contacto.html">Contacto</a>
+      <span class="lang-switch">
+        <span aria-current="true">ES</span>
+        <a href="https://nachoalia.github.io/en/privacy.html" hreflang="en" lang="en">EN</a>
+      </span>
+    </nav>
+  </div>
+</header>
 
-  <h2>Seguridad</h2>
-  <p>Valoramos tu confianza al usar la App. Si bien no recopilamos datos personales directamente, nos apoyamos en servicios de terceros que aplican medidas de seguridad adecuadas.</p>
+<main id="main">
+  <section class="legal">
+    <div class="container">
+      <div class="legal-body">
+        <h1>Política de Privacidad</h1>
+        <p class="updated">Última actualización: 18 de diciembre de 2026</p>
 
-  <h2>Enlaces a otros sitios</h2>
-  <p>La App puede contener enlaces a sitios externos. No tenemos control sobre el contenido o políticas de privacidad de esos sitios.</p>
+        <p class="lead">Esta política explica qué datos tratan las aplicaciones móviles
+           publicadas por Ignacio Alianiello bajo el nombre <strong>Titann</strong>, para qué
+           se usan y cómo podés ejercer tus derechos.</p>
 
-  <h2>Privacidad de menores</h2>
-  <p>La App no está dirigida a menores de 13 años. No recopilamos información personal de niños.</p>
+        <nav class="toc" aria-labelledby="toc-title">
+          <h2 id="toc-title">Contenido</h2>
+          <ol>
+            <li><a href="#responsable">Responsable</a></li>
+            <li><a href="#alcance">Alcance</a></li>
+            <li><a href="#datos">Qué datos se tratan</a></li>
+            <li><a href="#permisos">Permisos del dispositivo</a></li>
+            <li><a href="#publicidad">Publicidad</a></li>
+            <li><a href="#terceros">Servicios de terceros</a></li>
+            <li><a href="#finalidad">Finalidad</a></li>
+            <li><a href="#conservacion">Conservación</a></li>
+            <li><a href="#seguridad">Seguridad</a></li>
+            <li><a href="#transferencias">Transferencias internacionales</a></li>
+            <li><a href="#enlaces">Enlaces a otros sitios</a></li>
+            <li><a href="#menores">Menores de edad</a></li>
+            <li><a href="#derechos">Tus derechos (Ley 25.326)</a></li>
+            <li><a href="#eliminacion">Eliminación de datos</a></li>
+            <li><a href="#cambios">Cambios en esta política</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ol>
+        </nav>
 
-  <h2>Cambios en esta política</h2>
-  <p>Podemos actualizar esta Política de Privacidad ocasionalmente. Se recomienda revisar esta página periódicamente.</p>
+        <h2 id="responsable">1. Responsable</h2>
+        <p>El responsable del tratamiento de los datos es <strong>Ignacio Alianiello</strong>,
+           desarrollador independiente que publica sus aplicaciones bajo el nombre
+           <strong>Titann</strong>.</p>
+        <p>Contacto para cualquier cuestión de privacidad:
+           <a href="mailto:nachoalianiello@gmail.com">nachoalianiello@gmail.com</a></p>
 
-  <h2>Contacto</h2>
-  <p>Si tenés preguntas o sugerencias sobre esta Política de Privacidad, podés contactarnos en:</p>
+        <h2 id="alcance">2. Alcance</h2>
+        <p>Esta política se aplica a las aplicaciones móviles publicadas en Google Play bajo
+           esta cuenta de desarrollador (en adelante, «la App» o «las Apps»), y al sitio
+           <a href="https://nachoalia.github.io/">nachoalia.github.io</a>.</p>
+        <p>Aplicaciones alcanzadas a la fecha de esta versión:</p>
+        <ul>
+          <li><strong>Anotador Generala</strong> (<code>com.nachoalia.anotadorgenerala</code>) —
+              anotador digital de partidas de generala, desarrollado con fines de
+              entretenimiento.</li>
+        </ul>
+        <p>El <strong>sitio web</strong> es estático: no usa cookies, no tiene formularios,
+           no incluye analítica y no recolecta ningún dato de quien lo visita.</p>
 
-  <p><strong>nachoalianiello@gmail.com</strong></p>
+        <!-- TODO (por app): al publicar una app nueva, agregala a la lista de arriba con su
+             package name y una línea de descripción, y revisá si cambia algo de las
+             secciones 3, 4, 5 y 6. -->
+
+        <h2 id="datos">3. Qué datos se tratan</h2>
+
+        <h3>3.1. Datos que el desarrollador NO recolecta</h3>
+        <p>Las Apps <strong>no recopilan información personal directamente</strong> y el
+           desarrollador <strong>no opera servidores propios</strong>. En particular, las Apps
+           no piden ni almacenan en ningún servidor:</p>
+        <ul>
+          <li>Nombre, apellido, documento ni domicilio.</li>
+          <li>Dirección de correo electrónico ni número de teléfono.</li>
+          <li>Datos de pago ni información financiera.</li>
+          <li>Ubicación precisa (GPS).</li>
+          <li>Contactos, fotos, archivos, micrófono ni cámara.</li>
+        </ul>
+        <p>Tampoco hay cuentas de usuario: no existe registro ni inicio de sesión.</p>
+
+        <h3>3.2. Datos que quedan guardados en tu dispositivo</h3>
+        <p>Para que la App funcione, guarda información <strong>únicamente en el
+           almacenamiento interno de tu teléfono</strong>, mediante el almacenamiento local
+           del sistema. En el caso de Anotador Generala, eso incluye las partidas, los
+           nombres o apodos que vos escribís para identificar a los jugadores, los puntajes y
+           las preferencias de la aplicación.</p>
+        <p>Esta información <strong>no se transmite</strong> al desarrollador ni a terceros,
+           no sale del dispositivo y se elimina por completo cuando borrás los datos de la
+           App o la desinstalás.</p>
+
+        <h3>3.3. Datos que pueden recoger automáticamente los servicios de terceros</h3>
+        <p>Las Apps utilizan servicios de terceros que pueden recopilar automáticamente
+           información que, en ciertos casos, permite identificar tu dispositivo:</p>
+        <ul>
+          <li>Dirección IP.</li>
+          <li>Tipo y modelo de dispositivo.</li>
+          <li>Sistema operativo y su versión.</li>
+          <li>Identificadores publicitarios (el ID de publicidad de Android).</li>
+          <li>Idioma y país aproximado derivado de la IP.</li>
+          <li>Datos de interacción con los anuncios (impresiones y clics).</li>
+        </ul>
+        <p>Estos datos los recoge y trata directamente el proveedor del servicio, conforme a
+           sus propias políticas, y se utilizan para mostrar anuncios y para prevenir el
+           fraude publicitario.</p>
+
+        <h2 id="permisos">4. Permisos del dispositivo</h2>
+        <p>Las Apps solicitan únicamente los permisos necesarios para funcionar:</p>
+        <ul>
+          <li><strong>Internet y estado de la red</strong> — necesarios para cargar los
+              anuncios. Sin conexión, la App sigue funcionando y no se muestran anuncios.</li>
+          <li><strong>Vibración</strong> — para la respuesta háptica al tocar la pantalla.</li>
+          <li><strong>Mantener la pantalla encendida</strong> — para que la pantalla no se
+              apague mientras estás anotando una partida.</li>
+        </ul>
+        <p>Las Apps no solicitan permisos de ubicación, cámara, micrófono, contactos ni
+           acceso a tus archivos personales.</p>
+
+        <h2 id="publicidad">5. Publicidad</h2>
+        <p>Anotador Generala muestra publicidad mediante <strong>Google AdMob</strong>, un
+           servicio de publicidad de Google. Los formatos utilizados son banners y anuncios
+           intersticiales (a pantalla completa entre pantallas de la App).</p>
+        <p>AdMob puede usar cookies, el identificador de publicidad del dispositivo y
+           tecnologías similares para mostrar anuncios, medir su rendimiento y limitar la
+           cantidad de veces que ves el mismo aviso. Según tu configuración y tu país, los
+           anuncios pueden ser personalizados o no personalizados.</p>
+        <p>Podés conocer cómo Google utiliza los datos de las apps que usan sus servicios en:
+           <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">
+           policies.google.com/technologies/partner-sites</a>, y cómo utiliza los datos con
+           fines publicitarios en:
+           <a href="https://policies.google.com/technologies/ads" rel="noopener">
+           policies.google.com/technologies/ads</a>.</p>
+
+        <h3>Cómo limitar la publicidad personalizada</h3>
+        <p>El identificador de publicidad pertenece a tu dispositivo, no al desarrollador.
+           Podés restablecerlo o eliminarlo en cualquier momento desde
+           <strong>Ajustes › Google › Todos los servicios › Anuncios</strong> de tu teléfono
+           Android. Al eliminarlo, seguirás viendo anuncios, pero no personalizados.</p>
+
+        <h2 id="terceros">6. Servicios de terceros</h2>
+        <p>Cada proveedor trata los datos según su propia política de privacidad:</p>
+        <ul>
+          <li><strong>Google Play Services</strong> (en uso) — infraestructura de Google
+              necesaria para distribuir y ejecutar la App en Android.
+              <a href="https://policies.google.com/privacy" rel="noopener">Política de privacidad de Google</a>.</li>
+          <li><strong>Google AdMob</strong> (en uso) — publicidad.
+              <a href="https://support.google.com/admob/answer/6128543" rel="noopener">Información de AdMob</a>.</li>
+          <li><strong>Google Play</strong> (en uso) — la tienda informa al desarrollador
+              estadísticas agregadas y anónimas de instalaciones, fallos y valoraciones.
+              Estos informes no permiten identificar a ningún usuario en particular.</li>
+        </ul>
+        <p>A la fecha de esta versión, las Apps <strong>no utilizan</strong> Firebase
+           Analytics, Google Analytics, Crashlytics, redes sociales, ni ningún otro servicio
+           de analítica o seguimiento. Si en el futuro se incorporara alguno, esta política se
+           actualizará antes de que entre en funcionamiento.</p>
+
+        <!-- TODO (por app): si incorporás Firebase (Analytics, Crashlytics, Cloud Messaging,
+             Auth o Firestore), otra red de anuncios, o un backend propio, agregá acá el
+             servicio con su link de política, actualizá la sección 3.3 con los datos que
+             recoge, y revisá la declaración de "Seguridad de los datos" en Play Console. -->
+
+        <h2 id="finalidad">7. Finalidad del tratamiento</h2>
+        <p>Los datos descritos se tratan exclusivamente para:</p>
+        <ul>
+          <li>Permitir que la App funcione y conserve tu partida en el dispositivo.</li>
+          <li>Mostrar publicidad, que es lo que permite que la App sea gratuita.</li>
+          <li>Detectar y prevenir fraude, abuso y fallos técnicos.</li>
+          <li>Responder a tus consultas, si nos escribís.</li>
+        </ul>
+        <p>No se venden, alquilan ni ceden datos personales a terceros con fines comerciales.
+           No se toman decisiones automatizadas que produzcan efectos jurídicos sobre vos.</p>
+
+        <h2 id="conservacion">8. Conservación</h2>
+        <ul>
+          <li><strong>Datos en tu dispositivo:</strong> permanecen hasta que borres los datos
+              de la App o la desinstales. El control es enteramente tuyo.</li>
+          <li><strong>Datos en poder de terceros:</strong> se conservan según los plazos que
+              fija cada proveedor en su propia política.</li>
+          <li><strong>Correos que nos envíes:</strong> se conservan mientras sean necesarios
+              para atender tu consulta y, como máximo, por 24 meses.</li>
+        </ul>
+
+        <h2 id="seguridad">9. Seguridad</h2>
+        <p>Valoramos tu confianza al usar la App. Como no se recopilan datos personales
+           directamente ni existen servidores propios, la superficie de exposición es mínima:
+           la información que la App guarda queda protegida por el aislamiento de aplicaciones
+           del propio sistema Android, que impide que otras apps accedan a ella.</p>
+        <p>Para los datos que tratan los servicios de terceros nos apoyamos en las medidas de
+           seguridad de esos proveedores. Ningún método de transmisión o almacenamiento
+           electrónico es completamente seguro, de modo que no puede garantizarse una
+           seguridad absoluta.</p>
+
+        <h2 id="transferencias">10. Transferencias internacionales</h2>
+        <p>Los servicios de terceros mencionados son operados por Google LLC y pueden tratar
+           la información en servidores ubicados fuera de la República Argentina, incluidos
+           los Estados Unidos. Al usar la App, esos tratamientos se realizan conforme a las
+           políticas y a los marcos de transferencia de datos de dichos proveedores.</p>
+
+        <h2 id="enlaces">11. Enlaces a otros sitios</h2>
+        <p>La App y este sitio pueden contener enlaces a sitios externos, incluidos los de los
+           anunciantes. No tenemos control sobre el contenido ni sobre las políticas de
+           privacidad de esos sitios, y no somos responsables de ellos. Te recomendamos leer
+           la política de privacidad de cada sitio que visites.</p>
+
+        <h2 id="menores">12. Menores de edad</h2>
+        <p>Las Apps no están dirigidas a menores de 13 años y no recopilamos a sabiendas
+           información personal de niñas y niños. Las Apps no están inscriptas en el programa
+           «Diseñado para familias» de Google Play.</p>
+        <p>Si sos madre, padre o tutor y creés que un menor a tu cargo nos proporcionó datos
+           personales, escribinos a
+           <a href="mailto:nachoalianiello@gmail.com">nachoalianiello@gmail.com</a> y los
+           eliminaremos.</p>
+
+        <h2 id="derechos">13. Tus derechos (Ley 25.326)</h2>
+        <p>Como titular de los datos personales, la
+           <strong>Ley 25.326 de Protección de Datos Personales</strong> de la República
+           Argentina te reconoce los derechos de <strong>acceso</strong>,
+           <strong>rectificación</strong>, <strong>actualización</strong> y
+           <strong>supresión</strong> de tus datos. Podés ejercerlos de forma gratuita
+           escribiendo a
+           <a href="mailto:nachoalianiello@gmail.com">nachoalianiello@gmail.com</a>.</p>
+        <p>El titular de los datos personales tiene la facultad de ejercer el derecho de
+           acceso a los mismos en forma gratuita a intervalos no inferiores a seis meses,
+           salvo que se acredite un interés legítimo al efecto, conforme lo establecido en el
+           artículo 14, inciso 3 de la Ley N.º 25.326.</p>
+        <p>La <strong>Agencia de Acceso a la Información Pública</strong>, en su carácter de
+           Órgano de Control de la Ley N.º 25.326, tiene la atribución de atender las
+           denuncias y reclamos que interpongan quienes resulten afectados en sus derechos por
+           incumplimiento de las normas vigentes en materia de protección de datos personales.</p>
+
+        <h2 id="eliminacion">14. Eliminación de datos</h2>
+        <p>Podés eliminar en cualquier momento, y de forma inmediata, todos los datos que la
+           App guardó en tu teléfono: entrá en
+           <strong>Ajustes › Aplicaciones › [la App] › Almacenamiento › Borrar datos</strong>,
+           o simplemente desinstalá la aplicación.</p>
+        <p>Si además querés pedir la eliminación de cualquier dato personal que el
+           desarrollador pudiera tener, el procedimiento, los plazos y qué incluir en el
+           pedido están detallados en la página de
+           <a href="https://nachoalia.github.io/delete-account.html">eliminación de datos y de
+           la cuenta</a>. El trámite es gratuito y se responde dentro de los 30 días.</p>
+
+        <h2 id="cambios">15. Cambios en esta política</h2>
+        <p>Esta política puede actualizarse cada tanto, por ejemplo si una App incorpora una
+           función o un servicio nuevo. La versión vigente es siempre la publicada en esta
+           página, con su fecha de última actualización arriba. Te recomendamos revisarla
+           periódicamente. Si se produjera un cambio sustancial en el tratamiento de tus
+           datos, se avisará dentro de la App.</p>
+
+        <h2 id="contacto">16. Contacto</h2>
+        <p>Si tenés preguntas, sugerencias o reclamos sobre esta Política de Privacidad,
+           podés escribir a:</p>
+        <p><a class="email-link" href="mailto:nachoalianiello@gmail.com">nachoalianiello@gmail.com</a></p>
+        <p>Responsable: Ignacio Alianiello — Titann.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>© 2026 Ignacio Alianiello</p>
+    <ul class="footer-links">
+      <li><a href="https://nachoalia.github.io/privacy-policy/">Privacidad</a></li>
+      <li><a href="https://nachoalia.github.io/terms.html">Términos</a></li>
+      <li><a href="https://nachoalia.github.io/contacto.html">Contacto</a></li>
+    </ul>
+  </div>
+</footer>
 
 </body>
 </html>
