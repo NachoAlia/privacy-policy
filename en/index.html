@@ -664,11 +664,14 @@ hr {
               </tr>
               <tr>
                 <th scope="row">What leaves the device</th>
-                <td>None of the above. Only the ad requests made by Google AdMob.</td>
+                <td>None of the above is sent to Titann. Only the ad requests made by Google
+                    AdMob. If the user has Android backup switched on, the system may include
+                    this data in their own Google backup.</td>
               </tr>
               <tr>
                 <th scope="row">Permissions needing approval</th>
-                <td>None.</td>
+                <td>The app requests none. The package declares two it does not use; see
+                    below.</td>
               </tr>
             </tbody>
           </table>
@@ -678,6 +681,9 @@ hr {
              preferences in the phone's internal storage. That information is not transmitted
              to Titann or to third parties, and it disappears when the app's data is cleared
              or the app is uninstalled.</p>
+          <p>If the user has <strong>Android backup</strong> switched on, the system may
+             include this data in their personal Google backup. That backup belongs to the
+             user and is governed by Google's privacy policy, not by this one.</p>
 
           <h3>Permissions</h3>
           <ul>
@@ -685,7 +691,13 @@ hr {
             <li><strong>Vibration</strong> — for haptic feedback on touch.</li>
             <li><strong>Keep the screen on</strong> — so the screen does not switch off while
                 a game is being scored.</li>
+            <li><strong>Advertising ID and Android Privacy Sandbox</strong> (ad topics and
+                attribution) — used by AdMob, as described in section 5.</li>
           </ul>
+          <p>The package also declares two permissions the app <strong>does not use and never
+             requests</strong>: "display over other apps" and "write to external storage".
+             They come from the template of the toolkit it is built with. Android does not
+             grant them on its own, and the app does not ask the user to turn them on.</p>
 
           <h3>Advertising</h3>
           <p>It shows Google AdMob ads as banners and interstitials (full screen between the
@@ -828,8 +840,10 @@ hr {
           <h3>Permissions</h3>
           <p>The app <strong>requests no permission that needs the user's approval</strong>.
              The technical permissions it declares — internet access, network state, the
-             advertising identifier and Android's Privacy Sandbox (ad topics and attribution)
-             — are brought in by Google's ads library and are used for that alone.</p>
+             advertising identifier, Android's Privacy Sandbox (ad topics and attribution),
+             keeping the device awake and running a foreground service — are brought in
+             entirely by Google's ads library and are used for that alone. The app declares no
+             permission of its own.</p>
 
           <h3>Advertising and consent</h3>
           <p>It shows Google AdMob ads in two formats: a <strong>banner</strong> at the bottom
@@ -857,7 +871,8 @@ hr {
               <strong>La Batalla Anotador</strong> and <strong>PDFsway Convert</strong> are
               added, each with its annex. It is made explicit that some applications work with
               photos or files the user picks, and that Android backup may include the data the
-              applications keep on the phone.</dd>
+              applications keep on the phone, and that Anotador Generala declares two
+              permissions it does not use.</dd>
           <dt>18 December 2026</dt>
           <dd>First version, covering Anotador Generala.</dd>
         </dl>

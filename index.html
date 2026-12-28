@@ -687,12 +687,15 @@ hr {
               </tr>
               <tr>
                 <th scope="row">Qué sale del dispositivo</th>
-                <td>Nada de lo anterior. Solo las peticiones de anuncios que realiza Google
-                    AdMob.</td>
+                <td>Nada de lo anterior se envía a Titann. Solo las peticiones de anuncios
+                    que realiza Google AdMob. Si el usuario tiene activada la copia de
+                    seguridad de Android, el sistema puede incluir estos datos en su propia
+                    copia de Google.</td>
               </tr>
               <tr>
                 <th scope="row">Permisos que requieren autorización</th>
-                <td>Ninguno.</td>
+                <td>La aplicación no solicita ninguno. El paquete declara dos que no utiliza;
+                    ver más abajo.</td>
               </tr>
             </tbody>
           </table>
@@ -702,6 +705,9 @@ hr {
              puntajes y las preferencias en el almacenamiento interno del teléfono. Esa
              información no se transmite a Titann ni a terceros y desaparece al borrar los
              datos de la aplicación o al desinstalarla.</p>
+          <p>Si el usuario tiene activada la <strong>copia de seguridad de Android</strong>,
+             el sistema puede incluir estos datos en su copia personal de Google. Esa copia es
+             del usuario y se rige por la política de privacidad de Google, no por ésta.</p>
 
           <h3>Permisos</h3>
           <ul>
@@ -709,7 +715,14 @@ hr {
             <li><strong>Vibración</strong> — para la respuesta háptica al tocar la pantalla.</li>
             <li><strong>Mantener la pantalla encendida</strong> — para que la pantalla no se
                 apague mientras se anota una partida.</li>
+            <li><strong>ID de publicidad y Privacy Sandbox de Android</strong> (temas y
+                atribución de anuncios) — los usa AdMob, según la sección 5.</li>
           </ul>
+          <p>El paquete declara además dos permisos que la aplicación <strong>no utiliza y
+             nunca solicita</strong>: «mostrar sobre otras aplicaciones» y «escritura en
+             almacenamiento externo». Vienen de la plantilla del entorno con el que está
+             construida. Android no los concede por su cuenta, y la aplicación no pide al
+             usuario que los active.</p>
 
           <h3>Publicidad</h3>
           <p>Muestra anuncios de Google AdMob en formato banner e intersticial (a pantalla
@@ -859,9 +872,10 @@ hr {
           <h3>Permisos</h3>
           <p>La aplicación <strong>no solicita ningún permiso que requiera autorización del
              usuario</strong>. Los permisos técnicos que declara —acceso a internet, estado de
-             la red, identificador de publicidad y Privacy Sandbox de Android (temas y
-             atribución de anuncios)— los incorpora la biblioteca de anuncios de Google y se
-             utilizan solo para eso.</p>
+             la red, identificador de publicidad, Privacy Sandbox de Android (temas y
+             atribución de anuncios), mantener el dispositivo despierto y servicio en primer
+             plano— los incorpora íntegramente la biblioteca de anuncios de Google y se
+             utilizan solo para eso. La aplicación no declara ningún permiso por su cuenta.</p>
 
           <h3>Publicidad y consentimiento</h3>
           <p>Muestra anuncios de Google AdMob en dos formatos: un <strong>banner</strong> en
@@ -890,7 +904,7 @@ hr {
               Convert</strong>, cada una con su anexo. Se precisa que algunas aplicaciones
               trabajan con fotos o archivos que el propio usuario elige, y que la copia de
               seguridad de Android puede incluir los datos que las aplicaciones guardan en el
-              teléfono.</dd>
+              teléfono, y que Anotador Generala declara dos permisos que no utiliza.</dd>
           <dt>18 de diciembre de 2026</dt>
           <dd>Versión inicial, referida a Anotador Generala.</dd>
         </dl>
