@@ -743,19 +743,21 @@ hr {
           <p>The user can delete them at any time from
              <strong>Settings › Reset statistics</strong>, by removing games from the history,
              or by uninstalling the app.</p>
-          <p>If the user has <strong>Android backup</strong> switched on, the system may
-             include this data in their personal Google backup. That backup belongs to the
-             user and is governed by Google's privacy policy, not by this one.</p>
+          <p>The app is set up so that <strong>Android backup</strong> includes the games
+             database and the preferences, so the user does not lose them when changing
+             phone. If backup is switched on, that data sits in their personal Google backup,
+             which belongs to the user and is governed by Google's privacy policy, not by
+             this one.</p>
 
           <h3>Permissions</h3>
-          <ul>
-            <li><strong>Internet and network state</strong> — only to load the ads. Games work
-                offline.</li>
-            <li><strong>Vibration</strong> — for haptic feedback, which can be switched off in
-                Settings.</li>
-            <li><strong>Advertising ID and Android Privacy Sandbox</strong> (ad topics and
-                attribution) — used by AdMob, as described in section 5.</li>
-          </ul>
+          <p>The only permission the app declares on its own is <strong>vibration</strong>,
+             for haptic feedback, which can be switched off in Settings.</p>
+          <p>The rest are brought in by Google's ads library and are used for that alone:
+             internet access and network state, the advertising identifier, Android's Privacy
+             Sandbox (ad topics and attribution), keeping the device awake and running a
+             foreground service. Offline, games keep working and no ads are shown.</p>
+          <p>It declares no location, camera, microphone, contacts or storage
+             permissions.</p>
           <p>During a game the app can keep the screen on; that is a setting, and it needs no
              permission.</p>
 
