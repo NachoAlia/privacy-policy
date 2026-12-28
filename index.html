@@ -425,7 +425,8 @@ hr {
           </ol>
           <ol class="toc-annex">
             <li><a href="#anotador-generala">Anexo A — Anotador Generala</a></li>
-            <li><a href="#pdfsway-convert">Anexo B — PDFsway Convert</a></li>
+            <li><a href="#la-batalla-anotador">Anexo B — La Batalla Anotador</a></li>
+            <li><a href="#pdfsway-convert">Anexo C — PDFsway Convert</a></li>
           </ol>
         </nav>
 
@@ -444,9 +445,13 @@ hr {
           <li><strong>Anotador Generala</strong> (<code>com.nachoalia.anotadorgenerala</code>) —
               anotador digital de partidas de generala, desarrollado con fines de
               entretenimiento. Ver el <a href="#anotador-generala">Anexo A</a>.</li>
+          <li><strong>La Batalla Anotador</strong> (<code>com.labatalla.app</code>) —
+              anotador de partidas del juego de cartas La Batalla: lleva las apuestas, los
+              puntos, el historial y las estadísticas.
+              Ver el <a href="#la-batalla-anotador">Anexo B</a>.</li>
           <li><strong>PDFsway Convert</strong> (<code>com.pdfsway.convert</code>) —
               convierte imágenes en archivos PDF y reconoce el texto que aparece en ellas,
-              siempre dentro del dispositivo. Ver el <a href="#pdfsway-convert">Anexo B</a>.</li>
+              siempre dentro del dispositivo. Ver el <a href="#pdfsway-convert">Anexo C</a>.</li>
         </ul>
         <p>El <strong>sitio web</strong> es estático: no usa cookies, no tiene formularios,
            no incluye analítica y no recolecta ningún dato de quien lo visita.</p>
@@ -715,8 +720,73 @@ hr {
           <p>Únicamente los comunes indicados en la sección 6.</p>
         </section>
 
+        <section class="annex" aria-labelledby="la-batalla-anotador">
+          <h2 id="la-batalla-anotador">Anexo B — La Batalla Anotador</h2>
+          <p class="pkg">com.labatalla.app</p>
+          <p>Anotador de partidas del juego de cartas La Batalla: registra las apuestas en el
+             orden real, calcula los puntos, lleva la planilla, el historial y las
+             estadísticas por jugador.</p>
+
+          <table class="summary">
+            <caption>Resumen</caption>
+            <tbody>
+              <tr>
+                <th scope="row">Qué guarda en el teléfono</th>
+                <td>Los nombres de los jugadores, las partidas, las apuestas, los resultados,
+                    las estadísticas y las preferencias de configuración.</td>
+              </tr>
+              <tr>
+                <th scope="row">Qué sale del dispositivo</th>
+                <td>Nada de lo anterior se envía al desarrollador. Solo las peticiones de
+                    anuncios que realiza Google AdMob. Si el usuario tiene activada la copia
+                    de seguridad de Android, el sistema puede incluir estos datos en su propia
+                    copia de Google.</td>
+              </tr>
+              <tr>
+                <th scope="row">Permisos que requieren autorización</th>
+                <td>Ninguno.</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <h3>Datos guardados en el dispositivo</h3>
+          <p>Los nombres de los jugadores, las partidas, las apuestas, los resultados, las
+             estadísticas y las preferencias se guardan únicamente en el teléfono. No se
+             envían a ningún servidor del desarrollador, no requieren cuenta ni registro, y el
+             desarrollador no tiene acceso a ellos.</p>
+          <p>El usuario puede borrarlos en cualquier momento desde
+             <strong>Configuración › Restablecer estadísticas</strong>, eliminando partidas
+             del historial, o desinstalando la aplicación.</p>
+          <p>Si el usuario tiene activada la <strong>copia de seguridad de Android</strong>,
+             el sistema puede incluir estos datos en su copia personal de Google. Esa copia es
+             del usuario y se rige por la política de privacidad de Google, no por ésta.</p>
+
+          <h3>Permisos</h3>
+          <ul>
+            <li><strong>Internet y estado de la red</strong> — solo para cargar los anuncios.
+                Las partidas funcionan sin conexión.</li>
+            <li><strong>Vibración</strong> — para la respuesta háptica, que se puede desactivar
+                desde Configuración.</li>
+            <li><strong>ID de publicidad y Privacy Sandbox de Android</strong> (temas y
+                atribución de anuncios) — los usa AdMob, según se describe en la sección 5.</li>
+          </ul>
+          <p>Durante la partida la aplicación puede mantener la pantalla encendida; es una
+             opción de configuración y no requiere ningún permiso.</p>
+
+          <h3>Publicidad y consentimiento</h3>
+          <p>Muestra anuncios de Google AdMob en las condiciones descritas en la sección 5.</p>
+          <p>En las regiones donde la ley lo exige, por ejemplo el Espacio Económico Europeo y
+             el Reino Unido, la aplicación solicita el consentimiento antes de mostrar
+             anuncios personalizados, mediante la plataforma de consentimiento de Google. El
+             usuario puede cambiar su decisión desde
+             <strong>Configuración › Privacidad de anuncios</strong>.</p>
+
+          <h3>Servicios de terceros</h3>
+          <p>Únicamente los comunes indicados en la sección 6.</p>
+        </section>
+
         <section class="annex" aria-labelledby="pdfsway-convert">
-          <h2 id="pdfsway-convert">Anexo B — PDFsway Convert</h2>
+          <h2 id="pdfsway-convert">Anexo C — PDFsway Convert</h2>
           <p class="pkg">com.pdfsway.convert</p>
           <p>Convierte en archivos PDF las imágenes que el usuario elige y, si el usuario lo
              pide, reconoce el texto que aparece en ellas. Las dos tareas se realizan
@@ -732,9 +802,11 @@ hr {
               </tr>
               <tr>
                 <th scope="row">Qué sale del dispositivo</th>
-                <td>Ni las imágenes, ni los documentos, ni el texto reconocido. Solo las
-                    peticiones de anuncios que realiza Google AdMob, y aquello que el propio
-                    usuario decida compartir con otra aplicación.</td>
+                <td>Ni las imágenes, ni los documentos, ni el texto reconocido se envían al
+                    desarrollador. Solo las peticiones de anuncios que realiza Google AdMob, y
+                    aquello que el propio usuario decida compartir con otra aplicación. Si el
+                    usuario tiene activada la copia de seguridad de Android, el sistema puede
+                    incluir los documentos en su propia copia de Google.</td>
               </tr>
               <tr>
                 <th scope="row">Permisos que requieren autorización</th>
@@ -762,10 +834,15 @@ hr {
             <li>Las <strong>preferencias</strong>: el idioma elegido y los ajustes de
                 creación de PDF.</li>
           </ul>
-          <p>Nada de esto se copia, se sincroniza ni se envía a ningún sitio. El usuario
-             puede eliminar cualquier documento desde la pantalla «Documentos». Al
-             desinstalar la aplicación, Android borra también los PDF de su carpeta interna,
-             de modo que conviene guardar antes una copia de lo que se quiera conservar.</p>
+          <p>Nada de esto se envía al desarrollador ni se sincroniza con ningún servicio
+             suyo. El usuario puede eliminar cualquier documento desde la pantalla
+             «Documentos». Al desinstalar la aplicación, Android borra también los PDF de su
+             carpeta interna, de modo que conviene guardar antes una copia de lo que se quiera
+             conservar.</p>
+          <p>Si el usuario tiene activada la <strong>copia de seguridad de Android</strong>,
+             el sistema puede incluir los documentos y las preferencias en su copia personal
+             de Google. Esa copia es del usuario y se rige por la política de privacidad de
+             Google, no por ésta.</p>
 
           <h3>Reconocimiento de texto</h3>
           <p>El texto se reconoce con <strong>Google ML Kit</strong>, mediante un modelo que
@@ -781,9 +858,10 @@ hr {
 
           <h3>Permisos</h3>
           <p>La aplicación <strong>no solicita ningún permiso que requiera autorización del
-             usuario</strong>. Los permisos técnicos que declara —acceso a internet, estado
-             de la red e identificador de publicidad— los incorpora la biblioteca de anuncios
-             de Google y se utilizan solo para eso.</p>
+             usuario</strong>. Los permisos técnicos que declara —acceso a internet, estado de
+             la red, identificador de publicidad y Privacy Sandbox de Android (temas y
+             atribución de anuncios)— los incorpora la biblioteca de anuncios de Google y se
+             utilizan solo para eso.</p>
 
           <h3>Publicidad y consentimiento</h3>
           <p>Muestra anuncios de Google AdMob en dos formatos: un <strong>banner</strong> en
@@ -808,8 +886,11 @@ hr {
         <dl class="history">
           <dt>28 de diciembre de 2026</dt>
           <dd>Se reorganiza la política en una parte general y un anexo por aplicación. Se
-              incorpora PDFsway Convert, con su anexo. Se precisa que algunas aplicaciones
-              trabajan con fotos o archivos que el propio usuario elige.</dd>
+              incorporan <strong>La Batalla Anotador</strong> y <strong>PDFsway
+              Convert</strong>, cada una con su anexo. Se precisa que algunas aplicaciones
+              trabajan con fotos o archivos que el propio usuario elige, y que la copia de
+              seguridad de Android puede incluir los datos que las aplicaciones guardan en el
+              teléfono.</dd>
           <dt>18 de diciembre de 2026</dt>
           <dd>Versión inicial, referida a Anotador Generala.</dd>
         </dl>

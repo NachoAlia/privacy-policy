@@ -431,7 +431,8 @@ hr {
           </ol>
           <ol class="toc-annex">
             <li><a href="#anotador-generala">Annex A — Anotador Generala</a></li>
-            <li><a href="#pdfsway-convert">Annex B — PDFsway Convert</a></li>
+            <li><a href="#la-batalla-anotador">Annex B — La Batalla Anotador</a></li>
+            <li><a href="#pdfsway-convert">Annex C — PDFsway Convert</a></li>
           </ol>
         </nav>
 
@@ -450,9 +451,13 @@ hr {
           <li><strong>Anotador Generala</strong> (<code>com.nachoalia.anotadorgenerala</code>)
               — a digital scorecard for the dice game Generala, made for entertainment.
               See <a href="#anotador-generala">Annex A</a>.</li>
+          <li><strong>La Batalla Anotador</strong> (<code>com.labatalla.app</code>) —
+              a scorer for the card game La Batalla: it tracks the bids, the points, the
+              history and the statistics.
+              See <a href="#la-batalla-anotador">Annex B</a>.</li>
           <li><strong>PDFsway Convert</strong> (<code>com.pdfsway.convert</code>) —
               turns images into PDF files and recognises the text in them, always inside the
-              device. See <a href="#pdfsway-convert">Annex B</a>.</li>
+              device. See <a href="#pdfsway-convert">Annex C</a>.</li>
         </ul>
         <p>The <strong>website</strong> is static: no cookies, no forms, no analytics, and it
            collects nothing from visitors.</p>
@@ -690,8 +695,71 @@ hr {
           <p>Only the common ones listed in section 6.</p>
         </section>
 
+        <section class="annex" aria-labelledby="la-batalla-anotador">
+          <h2 id="la-batalla-anotador">Annex B — La Batalla Anotador</h2>
+          <p class="pkg">com.labatalla.app</p>
+          <p>A scorer for the card game La Batalla: it records the bids in the right order,
+             works out the points, and keeps the scoresheet, the history and the per-player
+             statistics.</p>
+
+          <table class="summary">
+            <caption>Summary</caption>
+            <tbody>
+              <tr>
+                <th scope="row">What it stores on the phone</th>
+                <td>The players' names, the games, the bids, the results, the statistics and
+                    the app's settings.</td>
+              </tr>
+              <tr>
+                <th scope="row">What leaves the device</th>
+                <td>None of the above is sent to the developer. Only the ad requests made by
+                    Google AdMob. If the user has Android backup switched on, the system may
+                    include this data in their own Google backup.</td>
+              </tr>
+              <tr>
+                <th scope="row">Permissions needing approval</th>
+                <td>None.</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <h3>Data stored on the device</h3>
+          <p>The players' names, the games, the bids, the results, the statistics and the
+             settings are stored only on the phone. They are not sent to any server of the
+             developer's, they need no account or sign-up, and the developer has no access to
+             them.</p>
+          <p>The user can delete them at any time from
+             <strong>Settings › Reset statistics</strong>, by removing games from the history,
+             or by uninstalling the app.</p>
+          <p>If the user has <strong>Android backup</strong> switched on, the system may
+             include this data in their personal Google backup. That backup belongs to the
+             user and is governed by Google's privacy policy, not by this one.</p>
+
+          <h3>Permissions</h3>
+          <ul>
+            <li><strong>Internet and network state</strong> — only to load the ads. Games work
+                offline.</li>
+            <li><strong>Vibration</strong> — for haptic feedback, which can be switched off in
+                Settings.</li>
+            <li><strong>Advertising ID and Android Privacy Sandbox</strong> (ad topics and
+                attribution) — used by AdMob, as described in section 5.</li>
+          </ul>
+          <p>During a game the app can keep the screen on; that is a setting, and it needs no
+             permission.</p>
+
+          <h3>Advertising and consent</h3>
+          <p>It shows Google AdMob ads under the conditions described in section 5.</p>
+          <p>Where the law requires it, for instance in the European Economic Area and the
+             United Kingdom, the app asks for consent before showing personalised ads, through
+             Google's consent platform. The user can change that choice from
+             <strong>Settings › Ad privacy</strong>.</p>
+
+          <h3>Third-party services</h3>
+          <p>Only the common ones listed in section 6.</p>
+        </section>
+
         <section class="annex" aria-labelledby="pdfsway-convert">
-          <h2 id="pdfsway-convert">Annex B — PDFsway Convert</h2>
+          <h2 id="pdfsway-convert">Annex C — PDFsway Convert</h2>
           <p class="pkg">com.pdfsway.convert</p>
           <p>Turns the images the user picks into PDF files and, if the user asks, recognises
              the text in them. Both tasks run entirely inside the device, with no internet
@@ -707,9 +775,11 @@ hr {
               </tr>
               <tr>
                 <th scope="row">What leaves the device</th>
-                <td>Neither the images, nor the documents, nor the recognised text. Only the
-                    ad requests made by Google AdMob, and whatever the user chooses to share
-                    with another app.</td>
+                <td>Neither the images, nor the documents, nor the recognised text are sent
+                    to the developer. Only the ad requests made by Google AdMob, and whatever
+                    the user chooses to share with another app. If the user has Android backup
+                    switched on, the system may include the documents in their own Google
+                    backup.</td>
               </tr>
               <tr>
                 <th scope="row">Permissions needing approval</th>
@@ -735,10 +805,14 @@ hr {
             <li>The <strong>preferences</strong>: the chosen language and the PDF
                 settings.</li>
           </ul>
-          <p>None of it is copied, synchronised or sent anywhere. The user can delete any
-             document from the "Documents" screen. Uninstalling the app also makes Android
-             erase the PDFs in its internal folder, so it is worth saving a copy of anything
-             to be kept.</p>
+          <p>None of it is sent to the developer or synchronised with any service of theirs.
+             The user can delete any document from the "Documents" screen. Uninstalling the
+             app also makes Android erase the PDFs in its internal folder, so it is worth
+             saving a copy of anything to be kept.</p>
+          <p>If the user has <strong>Android backup</strong> switched on, the system may
+             include the documents and the preferences in their personal Google backup. That
+             backup belongs to the user and is governed by Google's privacy policy, not by
+             this one.</p>
 
           <h3>Text recognition</h3>
           <p>Text is recognised with <strong>Google ML Kit</strong>, using a model bundled
@@ -753,9 +827,9 @@ hr {
 
           <h3>Permissions</h3>
           <p>The app <strong>requests no permission that needs the user's approval</strong>.
-             The technical permissions it declares — internet access, network state and the
-             advertising identifier — are brought in by Google's ads library and are used for
-             that alone.</p>
+             The technical permissions it declares — internet access, network state, the
+             advertising identifier and Android's Privacy Sandbox (ad topics and attribution)
+             — are brought in by Google's ads library and are used for that alone.</p>
 
           <h3>Advertising and consent</h3>
           <p>It shows Google AdMob ads in two formats: a <strong>banner</strong> at the bottom
@@ -780,8 +854,10 @@ hr {
         <dl class="history">
           <dt>28 December 2026</dt>
           <dd>The policy is reorganised into a general part and an annex per application.
-              PDFsway Convert is added, with its annex. It is made explicit that some
-              applications work with photos or files the user picks.</dd>
+              <strong>La Batalla Anotador</strong> and <strong>PDFsway Convert</strong> are
+              added, each with its annex. It is made explicit that some applications work with
+              photos or files the user picks, and that Android backup may include the data the
+              applications keep on the phone.</dd>
           <dt>18 December 2026</dt>
           <dd>First version, covering Anotador Generala.</dd>
         </dl>
