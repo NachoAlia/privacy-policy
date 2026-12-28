@@ -7,7 +7,7 @@
 <meta name="description" content="Política de privacidad de las aplicaciones Android de Titann: qué datos se tratan, servicios de terceros, derechos según la Ley 25.326 y cómo solicitar la eliminación de datos.">
 <link rel="canonical" href="https://nachoalia.github.io/privacy-policy/">
 <link rel="alternate" hreflang="es" href="https://nachoalia.github.io/privacy-policy/">
-<link rel="alternate" hreflang="en" href="https://nachoalia.github.io/en/privacy.html">
+<link rel="alternate" hreflang="en" href="https://nachoalia.github.io/privacy-policy/en/">
 <link rel="alternate" hreflang="x-default" href="https://nachoalia.github.io/privacy-policy/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Titann">
@@ -308,6 +308,57 @@ a:hover { color: var(--accent-hover); text-decoration-thickness: 2px; }
 .center-narrow { max-width: 54ch; }
 .mt-0 { margin-top: 0; }
 
+
+/* --- Anexos por aplicación ------------------------------------------------ */
+.annex {
+  border: 1px solid var(--border); border-radius: var(--radius-lg);
+  background: var(--surface); box-shadow: var(--shadow);
+  padding: clamp(1.1rem, 3vw, 1.7rem); margin: 2.4rem 0;
+}
+.annex > h2 { margin-top: 0; }
+.annex h3 { margin-top: 1.7em; }
+.annex h3:first-of-type { margin-top: 1.3em; }
+.pkg {
+  display: inline-block; font-family: var(--mono); font-size: .82rem;
+  color: var(--muted); background: var(--surface-alt);
+  border: 1px solid var(--border); border-radius: 999px;
+  padding: .2rem .7rem; margin: 0 0 1rem;
+}
+
+/* --- Tabla resumen de cada anexo ------------------------------------------ */
+.summary { width: 100%; border-collapse: collapse; margin: .4rem 0 1.4rem; font-size: .95rem; }
+.summary caption {
+  text-align: left; font-size: .8rem; text-transform: uppercase;
+  letter-spacing: .08em; color: var(--muted); padding-bottom: .55rem;
+}
+.summary th, .summary td {
+  text-align: left; vertical-align: top;
+  padding: .6rem .8rem; border: 1px solid var(--border);
+}
+.summary th { background: var(--surface-alt); font-weight: 600; color: var(--ink); width: 36%; }
+.summary td { color: var(--ink-soft); }
+@media (max-width: 560px) {
+  .summary, .summary tbody, .summary tr, .summary th, .summary td { display: block; width: auto; }
+  .summary tr { border: 1px solid var(--border); border-radius: var(--radius); margin-bottom: .8rem; }
+  .summary th, .summary td { border: 0; }
+  .summary th { padding-bottom: .1rem; }
+}
+
+/* --- Índice: lista de anexos ---------------------------------------------- */
+.toc-annex { margin: .9rem 0 0; padding-left: 1.25em; list-style: upper-alpha; }
+.toc-annex li { margin: .15em 0; }
+.toc-annex a { color: var(--ink-soft); }
+
+/* --- Historial de versiones ------------------------------------------------ */
+.history { font-size: .93rem; margin: 1rem 0 0; }
+.history dt { font-weight: 600; color: var(--ink); margin-top: .9em; }
+.history dd { margin: .15em 0 0; color: var(--ink-soft); }
+
+/* --- Separador entre la parte general y los anexos ------------------------ */
+hr {
+  border: 0; border-top: 1px solid var(--border);
+  margin: clamp(2.2rem, 5vw, 3.2rem) 0 2rem;
+}
 </style>
 </head>
 <body>
@@ -326,7 +377,7 @@ a:hover { color: var(--accent-hover); text-decoration-thickness: 2px; }
       <a href="https://nachoalia.github.io/contacto.html">Contacto</a>
       <span class="lang-switch">
         <span aria-current="true">ES</span>
-        <a href="https://nachoalia.github.io/en/privacy.html" hreflang="en" lang="en">EN</a>
+        <a href="https://nachoalia.github.io/privacy-policy/en/" hreflang="en" lang="en">EN</a>
       </span>
     </nav>
   </div>
@@ -337,11 +388,20 @@ a:hover { color: var(--accent-hover); text-decoration-thickness: 2px; }
     <div class="container">
       <div class="legal-body">
         <h1>Política de Privacidad</h1>
-        <p class="updated">Última actualización: 18 de diciembre de 2026</p>
+        <p class="updated">Última actualización: 28 de diciembre de 2026 · En vigencia desde esa fecha</p>
 
         <p class="lead">Esta política explica qué datos tratan las aplicaciones móviles
            publicadas por <strong>Titann</strong>, para qué se utilizan y cómo el usuario
            puede ejercer sus derechos.</p>
+
+        <div class="callout">
+          <p><strong>Cómo leer esta política.</strong> Las secciones 1 a 16 se aplican a
+             todas las aplicaciones de Titann. Al final hay un <strong>anexo por
+             aplicación</strong> con lo que es propio de cada una: qué guarda en el teléfono,
+             qué permisos solicita y qué servicios de terceros utiliza. Para saber qué rige
+             en la aplicación que está usando, lea la parte general y el anexo de esa
+             aplicación.</p>
+        </div>
 
         <nav class="toc" aria-labelledby="toc-title">
           <h2 id="toc-title">Contenido</h2>
@@ -363,6 +423,10 @@ a:hover { color: var(--accent-hover); text-decoration-thickness: 2px; }
             <li><a href="#cambios">Cambios en esta política</a></li>
             <li><a href="#contacto">Contacto</a></li>
           </ol>
+          <ol class="toc-annex">
+            <li><a href="#anotador-generala">Anexo A — Anotador Generala</a></li>
+            <li><a href="#pdfsway-convert">Anexo B — PDFsway Convert</a></li>
+          </ol>
         </nav>
 
         <h2 id="responsable">1. Responsable</h2>
@@ -379,14 +443,19 @@ a:hover { color: var(--accent-hover); text-decoration-thickness: 2px; }
         <ul>
           <li><strong>Anotador Generala</strong> (<code>com.nachoalia.anotadorgenerala</code>) —
               anotador digital de partidas de generala, desarrollado con fines de
-              entretenimiento.</li>
+              entretenimiento. Ver el <a href="#anotador-generala">Anexo A</a>.</li>
+          <li><strong>PDFsway Convert</strong> (<code>com.pdfsway.convert</code>) —
+              convierte imágenes en archivos PDF y reconoce el texto que aparece en ellas,
+              siempre dentro del dispositivo. Ver el <a href="#pdfsway-convert">Anexo B</a>.</li>
         </ul>
         <p>El <strong>sitio web</strong> es estático: no usa cookies, no tiene formularios,
            no incluye analítica y no recolecta ningún dato de quien lo visita.</p>
 
         <!-- TODO (por app): al publicar una app nueva, agregala a la lista de arriba con su
-             package name y una línea de descripción, y revisá si cambia algo de las
-             secciones 3, 4, 5 y 6. -->
+             package name y una línea de descripción, agregá su anexo al final del documento
+             siguiendo el modelo de los existentes, y sumala al índice. Las secciones 1 a 16
+             no deberían necesitar cambios salvo que la app nueva use un servicio de terceros
+             que todavía no figure en la sección 6. -->
 
         <h2 id="datos">3. Qué datos se tratan</h2>
 
@@ -399,16 +468,19 @@ a:hover { color: var(--accent-hover); text-decoration-thickness: 2px; }
           <li>Dirección de correo electrónico ni número de teléfono.</li>
           <li>Datos de pago ni información financiera.</li>
           <li>Ubicación precisa (GPS).</li>
-          <li>Contactos, fotos, archivos, micrófono ni cámara.</li>
+          <li>Contactos, micrófono ni cámara.</li>
         </ul>
         <p>Tampoco existen cuentas de usuario: no hay registro ni inicio de sesión.</p>
+        <p>Algunas Apps trabajan con <strong>fotos o archivos que el propio usuario
+           elige</strong> para que la App haga su tarea. Ese contenido se procesa dentro del
+           teléfono, no se envía a Titann ni a ningún tercero, y el anexo de cada App detalla
+           exactamente qué recibe y qué hace con ello.</p>
 
         <h3>3.2. Datos que quedan guardados en el dispositivo del usuario</h3>
-        <p>Para funcionar, la App guarda información <strong>únicamente en el almacenamiento
-           interno del teléfono del usuario</strong>, mediante el almacenamiento local del
-           sistema. En el caso de Anotador Generala, eso incluye las partidas, los nombres o
-           apodos que el usuario escribe para identificar a los jugadores, los puntajes y las
-           preferencias de la aplicación.</p>
+        <p>Para funcionar, las Apps guardan información <strong>únicamente en el
+           almacenamiento interno del teléfono del usuario</strong>, en un área privada a la
+           que ninguna otra aplicación tiene acceso. Qué guarda cada App en concreto está
+           detallado en su anexo.</p>
         <p>Esta información <strong>no se transmite</strong> a Titann ni a terceros, no sale
            del dispositivo y se elimina por completo cuando el usuario borra los datos de la
            App o la desinstala.</p>
@@ -430,21 +502,24 @@ a:hover { color: var(--accent-hover); text-decoration-thickness: 2px; }
            fraude publicitario.</p>
 
         <h2 id="permisos">4. Permisos del dispositivo</h2>
-        <p>Las Apps solicitan únicamente los permisos necesarios para funcionar:</p>
+        <p>Cada App solicita únicamente los permisos necesarios para funcionar, y el anexo de
+           cada una los enumera. Con independencia de la App:</p>
         <ul>
           <li><strong>Internet y estado de la red</strong> — necesarios para cargar los
-              anuncios. Sin conexión, la App sigue funcionando y no se muestran anuncios.</li>
-          <li><strong>Vibración</strong> — para la respuesta háptica al tocar la pantalla.</li>
-          <li><strong>Mantener la pantalla encendida</strong> — para que la pantalla no se
-              apague mientras se anota una partida.</li>
+              anuncios. Sin conexión, las Apps siguen funcionando y no se muestran
+              anuncios.</li>
+          <li>Ninguna App solicita permisos de <strong>ubicación, cámara, micrófono ni
+              contactos</strong>.</li>
+          <li>Ninguna App pide permiso de acceso al almacenamiento ni a la galería. Cuando una
+              App necesita una imagen o un archivo, se utiliza el <strong>selector del propio
+              sistema Android</strong>, que entrega a la App solo lo que el usuario eligió en
+              ese momento.</li>
         </ul>
-        <p>Las Apps no solicitan permisos de ubicación, cámara, micrófono, contactos ni
-           acceso a los archivos personales del usuario.</p>
 
         <h2 id="publicidad">5. Publicidad</h2>
-        <p>Anotador Generala muestra publicidad mediante <strong>Google AdMob</strong>, un
-           servicio de publicidad de Google. Los formatos utilizados son banners y anuncios
-           intersticiales (a pantalla completa entre pantallas de la App).</p>
+        <p>Las Apps gratuitas de Titann se financian con publicidad de
+           <strong>Google AdMob</strong>, un servicio de publicidad de Google. Los formatos
+           que utiliza cada App están indicados en su anexo.</p>
         <p>AdMob puede usar cookies, el identificador de publicidad del dispositivo y
            tecnologías similares para mostrar anuncios, medir su rendimiento y limitar la
            cantidad de veces que se muestra el mismo aviso. Según la configuración y el país
@@ -461,9 +536,13 @@ a:hover { color: var(--accent-hover); text-decoration-thickness: 2px; }
            El usuario puede restablecerlo o eliminarlo en cualquier momento desde
            <strong>Ajustes › Google › Todos los servicios › Anuncios</strong> de su teléfono
            Android. Al eliminarlo, seguirá viendo anuncios, pero no personalizados.</p>
+        <p>Algunas Apps incluyen además un formulario de consentimiento propio y una opción
+           para revisar esa elección más tarde; cuando es el caso, se indica en el anexo de
+           la App.</p>
 
         <h2 id="terceros">6. Servicios de terceros</h2>
-        <p>Cada proveedor trata los datos según su propia política de privacidad:</p>
+        <p>Cada proveedor trata los datos según su propia política de privacidad. Servicios
+           comunes a las Apps:</p>
         <ul>
           <li><strong>Google Play Services</strong> (en uso) — infraestructura de Google
               necesaria para distribuir y ejecutar la App en Android.
@@ -474,6 +553,7 @@ a:hover { color: var(--accent-hover); text-decoration-thickness: 2px; }
               estadísticas agregadas y anónimas de instalaciones, fallos y valoraciones.
               Estos informes no permiten identificar a ningún usuario en particular.</li>
         </ul>
+        <p>Si una App utiliza algún servicio adicional, figura en su anexo.</p>
         <p>A la fecha de esta versión, las Apps <strong>no utilizan</strong> Firebase
            Analytics, Google Analytics, Crashlytics, redes sociales, ni ningún otro servicio
            de analítica o seguimiento. Si en el futuro se incorporara alguno, esta política se
@@ -487,7 +567,8 @@ a:hover { color: var(--accent-hover); text-decoration-thickness: 2px; }
         <h2 id="finalidad">7. Finalidad del tratamiento</h2>
         <p>Los datos descritos se tratan exclusivamente para:</p>
         <ul>
-          <li>Permitir que la App funcione y conserve la partida en el dispositivo.</li>
+          <li>Permitir que la App funcione y conserve en el dispositivo la información que el
+              usuario le confía.</li>
           <li>Mostrar publicidad, que es lo que permite que la App sea gratuita.</li>
           <li>Detectar y prevenir fraude, abuso y fallos técnicos.</li>
           <li>Responder a las consultas que el usuario nos dirija.</li>
@@ -495,7 +576,6 @@ a:hover { color: var(--accent-hover); text-decoration-thickness: 2px; }
         <p>No se venden, alquilan ni ceden datos personales a terceros con fines comerciales.
            No se toman decisiones automatizadas que produzcan efectos jurídicos sobre el
            usuario.</p>
-
         <h2 id="conservacion">8. Conservación</h2>
         <ul>
           <li><strong>Datos en el dispositivo:</strong> permanecen hasta que el usuario borre
@@ -578,6 +658,161 @@ a:hover { color: var(--accent-hover); text-decoration-thickness: 2px; }
            usuario puede escribir a:</p>
         <p><a class="email-link" href="mailto:nachoalianiello@gmail.com">nachoalianiello@gmail.com</a></p>
         <p>Responsable del tratamiento: Ignacio Alianiello (Titann).</p>
+
+        <hr>
+
+        <h2 id="anexos">Anexos por aplicación</h2>
+        <p>Cada anexo describe lo que es propio de una aplicación. Todo lo demás está en las
+           secciones 1 a 16 y se aplica por igual a todas.</p>
+
+        <section class="annex" aria-labelledby="anotador-generala">
+          <h2 id="anotador-generala">Anexo A — Anotador Generala</h2>
+          <p class="pkg">com.nachoalia.anotadorgenerala</p>
+          <p>Anotador digital de partidas de generala, desarrollado con fines de
+             entretenimiento.</p>
+
+          <table class="summary">
+            <caption>Resumen</caption>
+            <tbody>
+              <tr>
+                <th scope="row">Qué guarda en el teléfono</th>
+                <td>Las partidas, los nombres o apodos que el usuario escribe para
+                    identificar a los jugadores, los puntajes y las preferencias de la
+                    aplicación.</td>
+              </tr>
+              <tr>
+                <th scope="row">Qué sale del dispositivo</th>
+                <td>Nada de lo anterior. Solo las peticiones de anuncios que realiza Google
+                    AdMob.</td>
+              </tr>
+              <tr>
+                <th scope="row">Permisos que requieren autorización</th>
+                <td>Ninguno.</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <h3>Datos guardados en el dispositivo</h3>
+          <p>La aplicación guarda las partidas, los nombres o apodos de los jugadores, los
+             puntajes y las preferencias en el almacenamiento interno del teléfono. Esa
+             información no se transmite a Titann ni a terceros y desaparece al borrar los
+             datos de la aplicación o al desinstalarla.</p>
+
+          <h3>Permisos</h3>
+          <ul>
+            <li><strong>Internet y estado de la red</strong> — para cargar los anuncios.</li>
+            <li><strong>Vibración</strong> — para la respuesta háptica al tocar la pantalla.</li>
+            <li><strong>Mantener la pantalla encendida</strong> — para que la pantalla no se
+                apague mientras se anota una partida.</li>
+          </ul>
+
+          <h3>Publicidad</h3>
+          <p>Muestra anuncios de Google AdMob en formato banner e intersticial (a pantalla
+             completa entre pantallas de la aplicación), en las condiciones descritas en la
+             sección 5.</p>
+
+          <h3>Servicios de terceros</h3>
+          <p>Únicamente los comunes indicados en la sección 6.</p>
+        </section>
+
+        <section class="annex" aria-labelledby="pdfsway-convert">
+          <h2 id="pdfsway-convert">Anexo B — PDFsway Convert</h2>
+          <p class="pkg">com.pdfsway.convert</p>
+          <p>Convierte en archivos PDF las imágenes que el usuario elige y, si el usuario lo
+             pide, reconoce el texto que aparece en ellas. Las dos tareas se realizan
+             íntegramente dentro del dispositivo y sin conexión a internet.</p>
+
+          <table class="summary">
+            <caption>Resumen</caption>
+            <tbody>
+              <tr>
+                <th scope="row">Qué guarda en el teléfono</th>
+                <td>Los archivos PDF creados, el nombre, la fecha y el tamaño de cada
+                    documento, y las preferencias de la aplicación.</td>
+              </tr>
+              <tr>
+                <th scope="row">Qué sale del dispositivo</th>
+                <td>Ni las imágenes, ni los documentos, ni el texto reconocido. Solo las
+                    peticiones de anuncios que realiza Google AdMob, y aquello que el propio
+                    usuario decida compartir con otra aplicación.</td>
+              </tr>
+              <tr>
+                <th scope="row">Permisos que requieren autorización</th>
+                <td>Ninguno.</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <h3>Las imágenes que el usuario elige</h3>
+          <p>Las imágenes se seleccionan con el <strong>selector de fotos del propio sistema
+             Android</strong>. La aplicación recibe solamente las fotos que el usuario marca
+             en ese momento, no tiene acceso al resto de la galería y no solicita permiso de
+             almacenamiento.</p>
+          <p>Para poder armar el documento, la aplicación hace una copia privada de las
+             imágenes elegidas. Esas copias se eliminan en cuanto ningún borrador las
+             utiliza, y el usuario puede borrarlas en cualquier momento desde
+             <strong>Ajustes › Almacenamiento</strong> dentro de la aplicación.</p>
+
+          <h3>Datos guardados en el dispositivo</h3>
+          <ul>
+            <li>Los <strong>archivos PDF creados</strong>, en una carpeta interna de la
+                aplicación.</li>
+            <li>El <strong>nombre, la fecha y el tamaño</strong> de cada documento, en una
+                base de datos local, para poder mostrar el historial.</li>
+            <li>Las <strong>preferencias</strong>: el idioma elegido y los ajustes de
+                creación de PDF.</li>
+          </ul>
+          <p>Nada de esto se copia, se sincroniza ni se envía a ningún sitio. El usuario
+             puede eliminar cualquier documento desde la pantalla «Documentos». Al
+             desinstalar la aplicación, Android borra también los PDF de su carpeta interna,
+             de modo que conviene guardar antes una copia de lo que se quiera conservar.</p>
+
+          <h3>Reconocimiento de texto</h3>
+          <p>El texto se reconoce con <strong>Google ML Kit</strong>, mediante un modelo que
+             viene incluido dentro de la aplicación. Funciona sin conexión desde la primera
+             vez que se abre y <strong>la imagen no se envía a ningún servidor</strong> para
+             procesarla. El texto reconocido se muestra en pantalla y no se guarda ni se
+             transmite.</p>
+
+          <h3>Compartir un documento</h3>
+          <p>Al tocar «Compartir», o al abrir un PDF con otra aplicación, Android muestra la
+             lista de aplicaciones disponibles y el archivo se entrega a la que el usuario
+             elija. Esa aplicación pasa a regirse por su propia política de privacidad.</p>
+
+          <h3>Permisos</h3>
+          <p>La aplicación <strong>no solicita ningún permiso que requiera autorización del
+             usuario</strong>. Los permisos técnicos que declara —acceso a internet, estado
+             de la red e identificador de publicidad— los incorpora la biblioteca de anuncios
+             de Google y se utilizan solo para eso.</p>
+
+          <h3>Publicidad y consentimiento</h3>
+          <p>Muestra anuncios de Google AdMob en dos formatos: un <strong>banner</strong> en
+             la parte inferior de las pantallas y un <strong>intersticial</strong> al
+             terminar de crear un documento, en las condiciones descritas en la sección 5.</p>
+          <p>En el Espacio Económico Europeo, el Reino Unido y Suiza, la aplicación muestra un
+             <strong>formulario de consentimiento</strong> la primera vez que se abre. El
+             usuario puede revisar y cambiar esa elección cuando quiera desde
+             <strong>Ajustes › Privacidad › Opciones de privacidad de anuncios</strong>.</p>
+
+          <h3>Servicios de terceros</h3>
+          <ul>
+            <li>Los comunes indicados en la sección 6.</li>
+            <li><strong>Google ML Kit</strong> (reconocimiento de texto en el dispositivo) —
+                el modelo se distribuye dentro de la aplicación y se ejecuta localmente, sin
+                enviar la imagen ni el texto a ningún servidor.
+                <a href="https://policies.google.com/privacy" rel="noopener">Política de privacidad de Google</a>.</li>
+          </ul>
+        </section>
+
+        <h2 id="historial">Historial de versiones</h2>
+        <dl class="history">
+          <dt>28 de diciembre de 2026</dt>
+          <dd>Se reorganiza la política en una parte general y un anexo por aplicación. Se
+              incorpora PDFsway Convert, con su anexo. Se precisa que algunas aplicaciones
+              trabajan con fotos o archivos que el propio usuario elige.</dd>
+          <dt>18 de diciembre de 2026</dt>
+          <dd>Versión inicial, referida a Anotador Generala.</dd>
+        </dl>
       </div>
     </div>
   </section>
