@@ -388,7 +388,7 @@ hr {
     <div class="container">
       <div class="legal-body">
         <h1>Política de Privacidad</h1>
-        <p class="updated">Última actualización: 28 de diciembre de 2026 · En vigencia desde esa fecha</p>
+        <p class="updated">Última actualización: 30 de diciembre de 2026 · En vigencia desde esa fecha</p>
 
         <p class="lead">Esta política explica qué datos tratan las aplicaciones móviles
            publicadas por <strong>Titann</strong>, para qué se utilizan y cómo el usuario
@@ -427,6 +427,7 @@ hr {
             <li><a href="#anotador-generala">Anexo A — Anotador Generala</a></li>
             <li><a href="#la-batalla-anotador">Anexo B — La Batalla Anotador</a></li>
             <li><a href="#pdfsway-convert">Anexo C — PDFsway Convert</a></li>
+            <li><a href="#pdfsway-editor">Anexo D — PDFsway Editor</a></li>
           </ol>
         </nav>
 
@@ -452,6 +453,10 @@ hr {
           <li><strong>PDFsway Convert</strong> (<code>com.pdfsway.convert</code>) —
               convierte imágenes en archivos PDF y reconoce el texto que aparece en ellas,
               siempre dentro del dispositivo. Ver el <a href="#pdfsway-convert">Anexo C</a>.</li>
+          <li><strong>PDFsway Editor</strong> (<code>com.pdfsway.editor</code>) —
+              anota, firma y reordena las páginas de un PDF que el usuario elige, y permite
+              reescribir el texto que el propio documento ya tenía, siempre dentro del
+              dispositivo. Ver el <a href="#pdfsway-editor">Anexo D</a>.</li>
         </ul>
         <p>El <strong>sitio web</strong> es estático: no usa cookies, no tiene formularios,
            no incluye analítica y no recolecta ningún dato de quien lo visita.</p>
@@ -900,8 +905,136 @@ hr {
           </ul>
         </section>
 
+        <section class="annex" aria-labelledby="pdfsway-editor">
+          <h2 id="pdfsway-editor">Anexo D — PDFsway Editor</h2>
+          <p class="pkg">com.pdfsway.editor</p>
+          <p>Anota, firma y reordena las páginas de un archivo PDF que el usuario elige, y
+             permite reescribir el texto que el propio documento ya tenía. Todo el trabajo se
+             realiza íntegramente dentro del dispositivo y sin conexión a internet.</p>
+
+          <table class="summary">
+            <caption>Resumen</caption>
+            <tbody>
+              <tr>
+                <th scope="row">Qué guarda en el teléfono</th>
+                <td>Una ficha de cada documento abierto —dónde está, su nombre, su tamaño y
+                    cuántas páginas tiene—, las ediciones sin terminar, las firmas que el
+                    usuario decide conservar y las preferencias de la aplicación.
+                    <strong>No guarda una copia de los documentos del usuario</strong>, salvo
+                    la copia de trabajo temporal descrita más abajo.</td>
+              </tr>
+              <tr>
+                <th scope="row">Qué sale del dispositivo</th>
+                <td>Ni el documento, ni lo que se escriba en él, ni las firmas se envían al
+                    desarrollador. Solo las peticiones de anuncios que realiza Google AdMob, y
+                    aquello que el propio usuario decida guardar o compartir con otra
+                    aplicación. La copia de seguridad de Android <strong>no incluye las firmas
+                    ni los documentos</strong>: solo los ajustes.</td>
+              </tr>
+              <tr>
+                <th scope="row">Permisos que requieren autorización</th>
+                <td>Ninguno.</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <h3>El documento que el usuario elige</h3>
+          <p>El archivo se abre con el <strong>selector de documentos del propio sistema
+             Android</strong>, o llega desde otra aplicación cuando el usuario decide abrirlo
+             o compartirlo con ésta. La aplicación recibe solamente ese archivo, no tiene
+             acceso al resto del teléfono y <strong>no solicita permiso de
+             almacenamiento</strong>.</p>
+          <p>Para poder mostrarlo y editarlo, la aplicación hace una <strong>copia de trabajo
+             privada</strong> en su propia carpeta temporal. Esa copia no se comparte con
+             nadie, y el usuario puede borrarla en cualquier momento desde <strong>Ajustes ›
+             Almacenamiento › Borrar archivos temporales</strong>.</p>
+          <p>La aplicación conserva el <strong>permiso de acceso</strong> que Android le
+             concede sobre los archivos abiertos, para poder volver a abrirlos desde su lista
+             de documentos. Ese permiso se suelta cuando el usuario quita el documento de la
+             lista.</p>
+
+          <h3>Documentos protegidos con contraseña</h3>
+          <p>Si el PDF pide una contraseña, la aplicación la solicita al abrirlo. La
+             contraseña <strong>se usa una sola vez y no se guarda nunca</strong>: ni en la
+             base de datos, ni en los ajustes, ni en los registros del sistema. Se pide de
+             nuevo cada vez que el documento se vuelve a abrir.</p>
+          <p>Para poder dibujar las páginas en pantalla, la <strong>copia de trabajo</strong>
+             se reescribe sin el cifrado. El archivo del teléfono conserva su contraseña y no
+             se modifica; la copia que el usuario guarde desde la aplicación se abrirá sin
+             ella. La aplicación lo advierte al abrir el documento, antes de que el usuario
+             empiece a trabajar.</p>
+
+          <h3>Datos guardados en el dispositivo</h3>
+          <ul>
+            <li>Una <strong>ficha</strong> de cada documento abierto: su ubicación, su
+                nombre, el número de páginas, el tamaño y la fecha en que se abrió por última
+                vez. Es una ficha <em>sobre</em> el archivo, no el archivo. Quitar un documento
+                de la lista borra la ficha y no toca el archivo del teléfono.</li>
+            <li>Las <strong>ediciones sin terminar</strong>, para poder retomar el trabajo
+                donde se dejó. El usuario puede desactivarlas en <strong>Ajustes ›
+                Edición</strong>.</li>
+            <li>Las <strong>firmas guardadas</strong>, como los trazos que las dibujan y no
+                como una imagen. <strong>Nunca salen del teléfono.</strong> El usuario puede
+                borrar cada una desde <strong>Ajustes › Firmas guardadas</strong>.</li>
+            <li>Las <strong>preferencias</strong>: el tema, el idioma elegido y si se
+                conservan las ediciones sin terminar.</li>
+          </ul>
+          <p>Nada de esto se envía al desarrollador ni se sincroniza con ningún servicio suyo.
+             Al desinstalar la aplicación, Android borra su base de datos y su carpeta
+             temporal; los documentos que el usuario haya guardado en su teléfono no se tocan,
+             porque viven fuera de la aplicación.</p>
+          <p>Si el usuario tiene activada la <strong>copia de seguridad de Android</strong>,
+             el sistema copia <strong>únicamente los ajustes</strong>. Las firmas y las
+             ediciones no se incluyen: una firma es un dato personal y el usuario eligió
+             guardarla en <em>este</em> teléfono, no en una copia en la nube. En un
+             <strong>traspaso directo de un teléfono a otro</strong>, que no sale del hardware
+             del propio usuario, sí viajan también las firmas.</p>
+
+          <h3>Guardar y compartir un documento</h3>
+          <p>Al guardar, Android pregunta dónde, y el archivo se escribe en el lugar que el
+             usuario elija. La aplicación <strong>no se queda con una copia</strong> del
+             resultado. Si el usuario elige reemplazar el original, se le advierte antes.</p>
+          <p>Al tocar «Compartir», Android muestra la lista de aplicaciones disponibles y el
+             archivo se entrega a la que el usuario elija. Esa aplicación pasa a regirse por su
+             propia política de privacidad.</p>
+
+          <h3>Permisos</h3>
+          <p>La aplicación <strong>no solicita ningún permiso que requiera autorización del
+             usuario</strong>. Los permisos técnicos que declara —acceso a internet, estado de
+             la red, identificador de publicidad, Privacy Sandbox de Android (temas y
+             atribución de anuncios), mantener el dispositivo despierto y servicio en primer
+             plano— los incorpora íntegramente la biblioteca de anuncios de Google y se
+             utilizan solo para eso. La aplicación no declara ningún permiso por su cuenta.</p>
+
+          <h3>Publicidad y consentimiento</h3>
+          <p>Muestra anuncios de Google AdMob en dos formatos: un <strong>banner</strong> en
+             la parte inferior de las pantallas y un <strong>intersticial</strong> al volver al
+             inicio después de guardar un documento, en las condiciones descritas en la
+             sección 5. No aparece ningún anuncio sobre el documento que se está editando, ni
+             al descartar el trabajo sin guardarlo.</p>
+          <p>En el Espacio Económico Europeo, el Reino Unido y Suiza, la aplicación muestra un
+             <strong>formulario de consentimiento</strong> la primera vez que se abre. El
+             usuario puede revisar y cambiar esa elección cuando quiera desde
+             <strong>Ajustes › Privacidad › Opciones de privacidad de anuncios</strong>.</p>
+
+          <h3>Servicios de terceros</h3>
+          <ul>
+            <li>Los comunes indicados en la sección 6.</li>
+            <li><strong>PDFBox para Android</strong> (lectura y escritura de archivos PDF) —
+                es una biblioteca de código abierto que se distribuye dentro de la aplicación y
+                se ejecuta localmente. No es un servicio: no establece ninguna conexión y no
+                envía el documento a ningún servidor.</li>
+          </ul>
+        </section>
+
         <h2 id="historial">Historial de versiones</h2>
         <dl class="history">
+          <dt>30 de diciembre de 2026</dt>
+          <dd>Se incorpora <strong>PDFsway Editor</strong>, con su anexo. Se precisa que esa
+              aplicación no guarda una copia de los documentos del usuario, que la contraseña
+              de un PDF protegido se usa una sola vez y no se guarda, que su copia de trabajo
+              se reescribe sin el cifrado para poder mostrar las páginas, y que su copia de
+              seguridad en la nube incluye únicamente los ajustes.</dd>
           <dt>28 de diciembre de 2026</dt>
           <dd>Se reorganiza la política en una parte general y un anexo por aplicación. Se
               incorporan <strong>La Batalla Anotador</strong> y <strong>PDFsway

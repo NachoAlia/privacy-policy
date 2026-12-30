@@ -389,7 +389,7 @@ hr {
     <div class="container">
       <div class="legal-body">
         <h1>Privacy Policy</h1>
-        <p class="updated">Last updated: 28 December 2026 · In force from that date</p>
+        <p class="updated">Last updated: 30 December 2026 · In force from that date</p>
 
         <div class="callout">
           <p>This is an English translation provided for convenience. The authoritative
@@ -433,6 +433,7 @@ hr {
             <li><a href="#anotador-generala">Annex A — Anotador Generala</a></li>
             <li><a href="#la-batalla-anotador">Annex B — La Batalla Anotador</a></li>
             <li><a href="#pdfsway-convert">Annex C — PDFsway Convert</a></li>
+            <li><a href="#pdfsway-editor">Annex D — PDFsway Editor</a></li>
           </ol>
         </nav>
 
@@ -458,6 +459,10 @@ hr {
           <li><strong>PDFsway Convert</strong> (<code>com.pdfsway.convert</code>) —
               turns images into PDF files and recognises the text in them, always inside the
               device. See <a href="#pdfsway-convert">Annex C</a>.</li>
+          <li><strong>PDFsway Editor</strong> (<code>com.pdfsway.editor</code>) —
+              annotates, signs and reorders the pages of a PDF the user picks, and lets them
+              rewrite the text the document already had, always inside the device.
+              See <a href="#pdfsway-editor">Annex D</a>.</li>
         </ul>
         <p>The <strong>website</strong> is static: no cookies, no forms, no analytics, and it
            collects nothing from visitors.</p>
@@ -866,8 +871,128 @@ hr {
           </ul>
         </section>
 
+        <section class="annex" aria-labelledby="pdfsway-editor">
+          <h2 id="pdfsway-editor">Annex D — PDFsway Editor</h2>
+          <p class="pkg">com.pdfsway.editor</p>
+          <p>Annotates, signs and reorders the pages of a PDF file the user picks, and lets
+             them rewrite the text the document already had. All of the work runs entirely
+             inside the device, with no internet connection.</p>
+
+          <table class="summary">
+            <caption>Summary</caption>
+            <tbody>
+              <tr>
+                <th scope="row">What it stores on the phone</th>
+                <td>A record of each document opened — where it is, its name, its size and
+                    how many pages it has —, unfinished edits, the signatures the user chooses
+                    to keep, and the app's preferences. <strong>It does not keep a copy of the
+                    user's documents</strong>, beyond the temporary working copy described
+                    below.</td>
+              </tr>
+              <tr>
+                <th scope="row">What leaves the device</th>
+                <td>Neither the document, nor anything written on it, nor the signatures are
+                    sent to the developer. Only the ad requests made by Google AdMob, and
+                    whatever the user chooses to save or share with another app. The Android
+                    backup <strong>does not include the signatures or the documents</strong>:
+                    settings only.</td>
+              </tr>
+              <tr>
+                <th scope="row">Permissions needing approval</th>
+                <td>None.</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <h3>The document the user picks</h3>
+          <p>The file is opened with <strong>Android's own document picker</strong>, or
+             arrives from another app when the user chooses to open or share it with this one.
+             The app receives only that file, has no access to the rest of the phone, and
+             <strong>asks for no storage permission</strong>.</p>
+          <p>To display and edit it, the app makes a <strong>private working copy</strong> in
+             its own temporary folder. That copy is shared with no one, and the user can clear
+             it at any time from <strong>Settings › Storage › Clear temporary files</strong>.</p>
+          <p>The app keeps the <strong>access permission</strong> Android grants it over the
+             files it opens, so it can reopen them from its document list. That permission is
+             released when the user removes the document from the list.</p>
+
+          <h3>Password-protected documents</h3>
+          <p>If the PDF asks for a password, the app asks for it on opening. The password is
+             <strong>used once and never stored</strong>: not in the database, not in the
+             settings, not in the system logs. It is asked for again every time the document
+             is reopened.</p>
+          <p>So that the pages can be drawn on screen, the <strong>working copy</strong> is
+             rewritten without the encryption. The file on the phone keeps its password and is
+             not modified; the copy the user saves from the app will open without it. The app
+             warns about this when the document is opened, before the user starts working.</p>
+
+          <h3>Data stored on the device</h3>
+          <ul>
+            <li>A <strong>record</strong> of each document opened: where it is, its name, the
+                page count, the size and when it was last opened. It is a record <em>about</em>
+                the file, not the file. Removing a document from the list deletes the record
+                and does not touch the file on the phone.</li>
+            <li><strong>Unfinished edits</strong>, so work can be picked up where it was left.
+                The user can switch these off in <strong>Settings › Editing</strong>.</li>
+            <li>The <strong>saved signatures</strong>, as the strokes that draw them rather
+                than as an image. <strong>They never leave the phone.</strong> The user can
+                delete each one from <strong>Settings › Saved signatures</strong>.</li>
+            <li>The <strong>preferences</strong>: the theme, the chosen language, and whether
+                unfinished edits are kept.</li>
+          </ul>
+          <p>None of this is sent to the developer or synchronised with any service of theirs.
+             On uninstalling the app, Android deletes its database and its temporary folder;
+             documents the user saved to their phone are untouched, because they live outside
+             the app.</p>
+          <p>If the user has <strong>Android backup</strong> switched on, the system copies
+             <strong>the settings only</strong>. Signatures and edits are not included: a
+             signature is personal data and the user chose to keep it on <em>this</em> phone,
+             not in a cloud copy. In a <strong>direct phone-to-phone transfer</strong>, which
+             never leaves the user's own hardware, the signatures travel too.</p>
+
+          <h3>Saving and sharing a document</h3>
+          <p>On saving, Android asks where, and the file is written wherever the user chooses.
+             The app <strong>keeps no copy</strong> of the result. If the user chooses to
+             replace the original, they are warned first.</p>
+          <p>On tapping "Share", Android shows the list of available apps and the file is
+             handed to the one the user picks. That app is then governed by its own privacy
+             policy.</p>
+
+          <h3>Permissions</h3>
+          <p>The app <strong>asks for no permission that requires the user's
+             approval</strong>. The technical permissions it declares — internet access,
+             network state, advertising identifier, Android Privacy Sandbox (topics and ad
+             attribution), keeping the device awake and foreground service — are brought in
+             entirely by Google's advertising library and are used only for that. The app
+             declares no permission of its own.</p>
+
+          <h3>Advertising and consent</h3>
+          <p>It shows Google AdMob ads in two formats: a <strong>banner</strong> at the foot
+             of the screens and an <strong>interstitial</strong> when returning home after
+             saving a document, under the conditions described in section 5. No ad appears
+             over the document being edited, nor on discarding work without saving it.</p>
+          <p>In the European Economic Area, the United Kingdom and Switzerland, the app shows
+             a <strong>consent form</strong> the first time it is opened. The user can review
+             and change that choice whenever they want from <strong>Settings › Privacy › Ad
+             privacy options</strong>.</p>
+
+          <h3>Third-party services</h3>
+          <ul>
+            <li>The common ones listed in section 6.</li>
+            <li><strong>PDFBox for Android</strong> (reading and writing PDF files) — an
+                open-source library distributed inside the app and run locally. It is not a
+                service: it opens no connection and sends the document to no server.</li>
+          </ul>
+        </section>
+
         <h2 id="history">Version history</h2>
         <dl class="history">
+          <dt>30 December 2026</dt>
+          <dd><strong>PDFsway Editor</strong> is added, with its annex. It is made explicit
+              that this app keeps no copy of the user's documents, that the password of a
+              protected PDF is used once and never stored, that its working copy is rewritten
+              without the encryption so the pages can be displayed, and that its cloud backup
+              covers the settings only.</dd>
           <dt>28 December 2026</dt>
           <dd>The policy is reorganised into a general part and an annex per application.
               <strong>La Batalla Anotador</strong> and <strong>PDFsway Convert</strong> are
